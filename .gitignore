@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# runtime data (player balances, jail, pets, logs) - never commit
+*.json
+!package.json
+!package-lock.json
+imported.flag
+
+# deps, builds, deploy bundles, backups
+node_modules/
+*.tgz
+backups/
+retired_art/
+*.log
+.DS_Store
